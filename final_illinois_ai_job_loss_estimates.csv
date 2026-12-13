@@ -1,12 +1,13 @@
-Industry,2030 Baseline Point Est,AI Susceptibility,Primary_AI_Displacement,Post_Primary_Employment,Secondary_Spillover_Loss,Total_Combined_Job_Loss,Net_2030_Employment
-Financial Activities,382000,0.75,286500.0,95500.0,0.0,286500.0,95500.0
-Information,86000,0.65,55900.0,30100.0,0.0,55900.0,30100.0
-Professional and Business Services,902884,0.65,586874.6,316009.4,0.0,586874.6,316009.4
-Government,865000,0.6,519000.0,346000.0,0.0,519000.0,346000.0
-Private Education and Health Services,1145000,0.5,572500.0,572500.0,0.0,572500.0,572500.0
-"Trade, Transportation, & Utilities",1225000,0.45,551250.0,673750.0,100759.0054124283,652009.0054124283,572990.9945875717
-Other Services,252000,0.4,100800.0,151200.0,165037.73047956775,265837.7304795678,0.0
-Leisure and Hospitality,612000,0.35,214200.0,397800.0,433467.09529972053,647667.0952997205,0.0
-Manufacturing,568000,0.25,142000.0,426000.0,0.0,142000.0,426000.0
-Construction,255000,0.15,38250.0,216750.0,109286.04645211049,147536.0464521105,107463.95354788951
-Mining,7100,0.15,1065.0,6035.0,0.0,1065.0,6035.0
+Industry Title,Exposure_E,Substitution_S,Augmentation_A,Justification,Loss_Score_L
+Financial Activities,0.88,0.8,0.3,High digital reliance with routine transactions; protected by moderate advisory relationships.,0.4928
+Information,0.92,0.5,0.75,Extremely high technical task overlap; strongly shielded by creative and verification requirements.,0.115
+Professional and Business Services,0.85,0.55,0.7,High task compatibility with LLMs; complemented by high strategic oversight and critical validation.,0.1403
+Private Education and Health Services,0.6,0.3,0.85,"Strongly insulated by high-touch patient care, teaching execution, and high legal liability.",0.027
+Government,0.75,0.7,0.4,"Relies on structured administrative paperwork, partially shielded by policy execution rules.",0.315
+"Trade, Transportation, & Utilities",0.55,0.7,0.35,Susceptible to supply chain and logistical automated workflows; balanced by physical handling.,0.2503
+Leisure and Hospitality,0.4,0.6,0.55,In-person services protected by direct physical host interactions and food preparation.,0.108
+Manufacturing,0.3,0.65,0.5,Transitioning physical processes with some routine physical-digital execution elements.,0.0975
+Construction,0.15,0.2,0.9,"Preponderance of physical manual dexterity, spatial problem solving, and low digital output requirements.",0.003
+Mining,0.15,0.2,0.9,"Preponderance of physical manual dexterity, spatial problem solving, and low digital output requirements.",0.003
+Other Services,0.45,0.5,0.6,Variable interpersonal personal care and repair services keeping exposure minimal.,0.09
+Total Nonfarm,0.45,0.5,0.6,Variable interpersonal personal care and repair services keeping exposure minimal.,0.09
