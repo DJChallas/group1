@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 1050 700">
+  <!-- Generator: Adobe Illustrator 31.0.1, SVG Export Plug-In . SVG Version: 2.1.5 Build 8)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: none;
+      }
+
+      .st1 {
+        fill: #444;
+      }
+
+      .st1, .st2, .st3, .st4, .st5 {
+        isolation: isolate;
+      }
+
+      .st1, .st3, .st4, .st5 {
+        font-family: Verdana, Verdana;
+      }
+
+      .st1, .st4 {
+        font-size: 9.6px;
+      }
+
+      .st6 {
+        fill: url(#linear-gradient);
+      }
+
+      .st7 {
+        stroke: #ebf0f8;
+      }
+
+      .st3 {
+        font-size: 11.52px;
+      }
+
+      .st3, .st5 {
+        fill: #2a3f5f;
+      }
+
+      .st8, .st4 {
+        fill: #fff;
+      }
+
+      .st5 {
+        font-size: 13.44px;
+      }
+
+      .st9 {
+        fill-opacity: 0;
+      }
+
+      .st10 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="st0" x="240.88" y="8.8" width="504" height="504"/>
+    </clipPath>
+    <linearGradient id="linear-gradient" x1="207.43" y1="745.09" x2="207.43" y2="746.05" gradientTransform="translate(-5241 361129) scale(30 -484)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#053061"/>
+      <stop offset=".1" stop-color="#2166ac"/>
+      <stop offset=".2" stop-color="#4393c3"/>
+      <stop offset=".3" stop-color="#92c5de"/>
+      <stop offset=".4" stop-color="#d1e5f0"/>
+      <stop offset=".5" stop-color="#f7f7f7"/>
+      <stop offset=".6" stop-color="#fddbc7"/>
+      <stop offset=".7" stop-color="#f4a582"/>
+      <stop offset=".8" stop-color="#d6604d"/>
+      <stop offset=".9" stop-color="#b2182b"/>
+      <stop offset="1" stop-color="#67001f"/>
+    </linearGradient>
+  </defs>
+  <rect class="st8" x="-98" y="-68" width="1152" height="768"/>
+  <g>
+    <g>
+      <g>
+        <path class="st7" d="M263.79,8.8v504"/>
+        <path class="st7" d="M309.61,8.8v504"/>
+        <path class="st7" d="M355.43,8.8v504"/>
+        <path class="st7" d="M401.25,8.8v504"/>
+        <path class="st7" d="M447.06,8.8v504"/>
+        <path class="st7" d="M492.88,8.8v504"/>
+        <path class="st7" d="M538.7,8.8v504"/>
+        <path class="st7" d="M584.51,8.8v504"/>
+        <path class="st7" d="M630.33,8.8v504"/>
+        <path class="st7" d="M676.15,8.8v504"/>
+        <path class="st7" d="M721.97,8.8v504"/>
+      </g>
+      <g>
+        <path class="st7" d="M240.88,489.89h504"/>
+        <path class="st7" d="M240.88,444.07h504"/>
+        <path class="st7" d="M240.88,398.25h504"/>
+        <path class="st7" d="M240.88,352.43h504"/>
+        <path class="st7" d="M240.88,306.62h504"/>
+        <path class="st7" d="M240.88,260.8h504"/>
+        <path class="st7" d="M240.88,214.98h504"/>
+        <path class="st7" d="M240.88,169.17h504"/>
+        <path class="st7" d="M240.88,123.35h504"/>
+        <path class="st7" d="M240.88,77.53h504"/>
+        <path class="st7" d="M240.88,31.71h504"/>
+      </g>
+    </g>
+    <path class="st7" d="M-98-68"/>
+    <path class="st7" d="M-98-68"/>
+    <g class="st10">
+      <g>
+        <image class="st2" width="11" height="11" transform="translate(240.88 8.8) scale(45.8182)" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA8AAAAPCAYAAAA71pVKAAAACXBIWXMAAABOAAAATgGxzR8zAAACJElEQVQoka3S/2vUBRzH8cc2vYY38Lgf2g+e+CUdiTEGndH8QSf4rQ6n+YOthuKQMCOLsSASUgtRJ0w5bKWgCOp0DLIRQ+cKXc4fhO0HpWZUrN/u8m7hSXnbZ7Hx8YfzP1jv39/v1+v55F0Gey0KN1dHbTrzHqhoeFdFZtTEyKC/U5+AhdM5fxxoE1u2AOR3H1NuFjMHNldH9eeKUqu3gfLMqGBpvWLfNYmZPJi8eUlQmBRflQRfPcgqg4nvToVzVm+zv7oB3PvsG6mOD827fkPHiasgUZf00+frFIIZMP5OY2l5qpALKzKjXu0KwOvH9hncn5bu/8JvuWKpDTY2vSIyPwrWP31rdsxlMP3LrTBYWu9obCX4du9JDac/Ntp+wc8/3AbxJbWG2t8wMPYYvLg9VRI2MTKo2HfNvOs3QHpfkyPtF6z8tEXnjhUg++P3wvSAys67oLXpaCn5z/F/wsRMXvWuy+DwvSsOvva2O/FhX/f8CmqqIt4/18LcF8BL3ZUl5oXTOUH/RYm6pERdUvnzmtnhv9RURdRURfz+9D9jvUOmcnlTubyg8Oh/EPawpTEMCpMWX+oF4207RY9fFKZbxVcsAWO9Qzq7H+ro2gOaixtKwmLLFoivSso8f4DI/KiBsccqO+/aevZlkFhTq2NLvbbm8yDWlSol3888CXseZDWe/KB0dflH0n2HtG790r+5LAgKj6zd8aZYNAIqm7fPhphnDZXDXOiiaKQAAAAASUVORK5CYII="/>
+        <text class="st4" data-notex="1" transform="translate(253.02 35.2)"><tspan x="0" y="0">1.00</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(299.1 35.2)"><tspan x="0" y="0">0.81</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(344.22 35.2)"><tspan x="0" y="0">0.36</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(390.3 35.2)"><tspan x="0" y="0">0.06</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(436.38 35.2)"><tspan x="0" y="0">0.23</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(482.46 35.2)"><tspan x="0" y="0">0.41</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(525.4 35.2)"><tspan x="0" y="0">-0.13</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(573.66 35.2)"><tspan x="0" y="0">0.12</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(619.74 35.2)"><tspan x="0" y="0">0.60</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(664.86 35.2)"><tspan x="0" y="0">0.49</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(708.76 35.2)"><tspan x="0" y="0">-0.20</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(253.02 81.28)"><tspan x="0" y="0">0.81</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(299.1 81.28)"><tspan x="0" y="0">1.00</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(344.22 81.28)"><tspan x="0" y="0">0.10</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(390.3 81.28)"><tspan x="0" y="0">0.22</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(434.2 81.28)"><tspan x="0" y="0">-0.01</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(482.46 81.28)"><tspan x="0" y="0">0.48</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(527.58 81.28)"><tspan x="0" y="0">0.11</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(573.66 81.28)"><tspan x="0" y="0">0.41</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(619.74 81.28)"><tspan x="0" y="0">0.64</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(664.86 81.28)"><tspan x="0" y="0">0.32</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(708.76 81.28)"><tspan x="0" y="0">-0.46</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(253.02 126.4)"><tspan x="0" y="0">0.36</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(299.1 126.4)"><tspan x="0" y="0">0.10</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(344.22 126.4)"><tspan x="0" y="0">1.00</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(388.12 126.4)"><tspan x="0" y="0">-0.72</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(436.38 126.4)"><tspan x="0" y="0">0.95</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(480.28 126.4)"><tspan x="0" y="0">-0.43</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(525.4 126.4)"><tspan x="0" y="0">-0.92</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(571.48 126.4)"><tspan x="0" y="0">-0.73</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(617.56 126.4)"><tspan x="0" y="0">-0.05</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(662.68 126.4)"><tspan x="0" y="0">-0.14</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(710.94 126.4)"><tspan x="0" y="0">0.68</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(253.02 172.48)"><tspan x="0" y="0">0.06</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(299.1 172.48)"><tspan x="0" y="0">0.22</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(342.04 172.48)"><tspan x="0" y="0">-0.72</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(390.3 172.48)"><tspan x="0" y="0">1.00</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(434.2 172.48)"><tspan x="0" y="0">-0.77</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(482.46 172.48)"><tspan x="0" y="0">0.76</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(527.58 172.48)"><tspan x="0" y="0">0.89</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(573.66 172.48)"><tspan x="0" y="0">0.88</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(619.74 172.48)"><tspan x="0" y="0">0.58</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(664.86 172.48)"><tspan x="0" y="0">0.54</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(708.76 172.48)"><tspan x="0" y="0">-0.79</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(253.02 218.56)"><tspan x="0" y="0">0.23</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(296.92 218.56)"><tspan x="0" y="0">-0.01</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(344.22 218.56)"><tspan x="0" y="0">0.95</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(388.12 218.56)"><tspan x="0" y="0">-0.77</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(436.38 218.56)"><tspan x="0" y="0">1.00</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(480.28 218.56)"><tspan x="0" y="0">-0.64</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(525.4 218.56)"><tspan x="0" y="0">-0.93</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(571.48 218.56)"><tspan x="0" y="0">-0.80</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(617.56 218.56)"><tspan x="0" y="0">-0.10</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(662.68 218.56)"><tspan x="0" y="0">-0.36</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(710.94 218.56)"><tspan x="0" y="0">0.79</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(253.02 264.64)"><tspan x="0" y="0">0.41</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(299.1 264.64)"><tspan x="0" y="0">0.48</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(342.04 264.64)"><tspan x="0" y="0">-0.43</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(390.3 264.64)"><tspan x="0" y="0">0.76</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(434.2 264.64)"><tspan x="0" y="0">-0.64</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(482.46 264.64)"><tspan x="0" y="0">1.00</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(527.58 264.64)"><tspan x="0" y="0">0.63</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(573.66 264.64)"><tspan x="0" y="0">0.77</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(619.74 264.64)"><tspan x="0" y="0">0.51</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(664.86 264.64)"><tspan x="0" y="0">0.83</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(708.76 264.64)"><tspan x="0" y="0">-0.77</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(250.84 309.76)"><tspan x="0" y="0">-0.13</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(299.1 309.76)"><tspan x="0" y="0">0.11</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(342.04 309.76)"><tspan x="0" y="0">-0.92</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(390.3 309.76)"><tspan x="0" y="0">0.89</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(434.2 309.76)"><tspan x="0" y="0">-0.93</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(482.46 309.76)"><tspan x="0" y="0">0.63</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(527.58 309.76)"><tspan x="0" y="0">1.00</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(573.66 309.76)"><tspan x="0" y="0">0.90</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(619.74 309.76)"><tspan x="0" y="0">0.39</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(664.86 309.76)"><tspan x="0" y="0">0.37</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(708.76 309.76)"><tspan x="0" y="0">-0.86</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(253.02 355.84)"><tspan x="0" y="0">0.12</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(299.1 355.84)"><tspan x="0" y="0">0.41</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(342.04 355.84)"><tspan x="0" y="0">-0.73</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(390.3 355.84)"><tspan x="0" y="0">0.88</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(434.2 355.84)"><tspan x="0" y="0">-0.80</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(482.46 355.84)"><tspan x="0" y="0">0.77</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(527.58 355.84)"><tspan x="0" y="0">0.90</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(573.66 355.84)"><tspan x="0" y="0">1.00</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(619.74 355.84)"><tspan x="0" y="0">0.62</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(664.86 355.84)"><tspan x="0" y="0">0.44</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(708.76 355.84)"><tspan x="0" y="0">-0.92</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(253.02 401.92)"><tspan x="0" y="0">0.60</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(299.1 401.92)"><tspan x="0" y="0">0.64</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(342.04 401.92)"><tspan x="0" y="0">-0.05</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(390.3 401.92)"><tspan x="0" y="0">0.58</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(434.2 401.92)"><tspan x="0" y="0">-0.10</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(482.46 401.92)"><tspan x="0" y="0">0.51</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(527.58 401.92)"><tspan x="0" y="0">0.39</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(573.66 401.92)"><tspan x="0" y="0">0.62</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(619.74 401.92)"><tspan x="0" y="0">1.00</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(664.86 401.92)"><tspan x="0" y="0">0.40</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(708.76 401.92)"><tspan x="0" y="0">-0.57</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(253.02 447.04)"><tspan x="0" y="0">0.49</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(299.1 447.04)"><tspan x="0" y="0">0.32</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(342.04 447.04)"><tspan x="0" y="0">-0.14</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(390.3 447.04)"><tspan x="0" y="0">0.54</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(434.2 447.04)"><tspan x="0" y="0">-0.36</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(482.46 447.04)"><tspan x="0" y="0">0.83</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(527.58 447.04)"><tspan x="0" y="0">0.37</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(573.66 447.04)"><tspan x="0" y="0">0.44</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(619.74 447.04)"><tspan x="0" y="0">0.40</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(664.86 447.04)"><tspan x="0" y="0">1.00</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(708.76 447.04)"><tspan x="0" y="0">-0.53</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(250.84 493.12)"><tspan x="0" y="0">-0.20</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(296.92 493.12)"><tspan x="0" y="0">-0.46</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(344.22 493.12)"><tspan x="0" y="0">0.68</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(388.12 493.12)"><tspan x="0" y="0">-0.79</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(436.38 493.12)"><tspan x="0" y="0">0.79</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(480.28 493.12)"><tspan x="0" y="0">-0.77</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(525.4 493.12)"><tspan x="0" y="0">-0.86</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(571.48 493.12)"><tspan x="0" y="0">-0.92</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(617.56 493.12)"><tspan x="0" y="0">-0.57</tspan></text>
+        <text class="st1" data-notex="1" transform="translate(662.68 493.12)"><tspan x="0" y="0">-0.53</tspan></text>
+        <text class="st4" data-notex="1" transform="translate(710.94 493.12)"><tspan x="0" y="0">1.00</tspan></text>
+      </g>
+    </g>
+    <path class="st0" d="M-98-68"/>
+    <path class="st0" d="M-98-68"/>
+    <g>
+      <text class="st3" transform="translate(259.71 523.59) rotate(45)"><tspan x="0" y="0">Construction</tspan></text>
+      <text class="st3" transform="translate(305.53 523.59) rotate(45)"><tspan x="0" y="0">Financial Activities</tspan></text>
+      <text class="st3" transform="translate(351.35 523.59) rotate(45)"><tspan x="0" y="0">Information</tspan></text>
+      <text class="st3" transform="translate(397.17 523.59) rotate(45)"><tspan x="0" y="0">Leisure and Hospitality</tspan></text>
+      <text class="st3" transform="translate(442.99 523.59) rotate(45)"><tspan x="0" y="0">Manufacturing</tspan></text>
+      <text class="st3" transform="translate(488.81 523.59) rotate(45)"><tspan x="0" y="0">Other Services</tspan></text>
+      <text class="st3" transform="translate(534.63 523.59) rotate(45)"><tspan x="0" y="0">Private Education and Health Services</tspan></text>
+      <text class="st3" transform="translate(580.44 523.59) rotate(45)"><tspan x="0" y="0">Professional and Business Services</tspan></text>
+      <text class="st3" transform="translate(626.26 523.59) rotate(45)"><tspan x="0" y="0">Trade, Transportation, &amp; Utilities</tspan></text>
+      <text class="st3" transform="translate(672.08 523.59) rotate(45)"><tspan x="0" y="0">Government</tspan></text>
+      <text class="st3" transform="translate(717.9 523.59) rotate(45)"><tspan x="0" y="0">Mining</tspan></text>
+    </g>
+    <g>
+      <text class="st3" transform="translate(196.13 493.93)"><tspan x="0" y="0">Mining</tspan></text>
+      <text class="st3" transform="translate(162.4 448.11)"><tspan x="0" y="0">Government</tspan></text>
+      <text class="st3" transform="translate(46.93 402.29)"><tspan x="0" y="0">Trade, Transportation, &amp; Utilities</tspan></text>
+      <text class="st3" transform="translate(32.08 356.46)"><tspan x="0" y="0">Professional and Business Services</tspan></text>
+      <text class="st3" transform="translate(13.81 310.65)"><tspan x="0" y="0">Private Education and Health Services</tspan></text>
+      <text class="st3" transform="translate(148.7 264.83)"><tspan x="0" y="0">Other Services</tspan></text>
+      <text class="st3" transform="translate(151.37 219.01)"><tspan x="0" y="0">Manufacturing</tspan></text>
+      <text class="st3" transform="translate(101.86 173.2)"><tspan x="0" y="0">Leisure and Hospitality</tspan></text>
+      <text class="st3" transform="translate(165.72 127.38)"><tspan x="0" y="0">Information</tspan></text>
+      <text class="st3" transform="translate(127.22 81.56)"><tspan x="0" y="0">Financial Activities</tspan></text>
+      <text class="st3" transform="translate(160.86 35.74)"><tspan x="0" y="0">Construction</tspan></text>
+    </g>
+  </g>
+  <g>
+    <g>
+      <rect class="st9" x="958" y="8.8" width="84.59" height="504"/>
+      <rect class="st6" x="967.6" y="38.56" width="28.8" height="464.64"/>
+      <g>
+        <text class="st3" transform="translate(999.18 507.23)"><tspan x="0" y="0">−1</tspan></text>
+        <text class="st3" transform="translate(999.18 391.07)"><tspan x="0" y="0">−0.5</tspan></text>
+        <text class="st3" transform="translate(999.18 274.91)"><tspan x="0" y="0">0</tspan></text>
+        <text class="st3" transform="translate(999.18 158.75)"><tspan x="0" y="0">0.5</tspan></text>
+        <text class="st3" transform="translate(999.18 42.59)"><tspan x="0" y="0">1</tspan></text>
+      </g>
+      <text class="st5" transform="translate(967.24 31.36)"><tspan x="0" y="0">Correlation</tspan></text>
+      <rect class="st0" x="967.6" y="38.56" width="28.8" height="464.64"/>
+    </g>
+    <text class="st5" transform="translate(464.37 687.97)"><tspan x="0" y="0">Industry</tspan></text>
+    <text class="st5" transform="translate(18.3 289.31) rotate(-90)"><tspan x="0" y="0">Industry</tspan></text>
+  </g>
+</svg>
