@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 863 2499.51">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3 {
+        fill: none;
+      }
+
+      .cls-2 {
+        stroke: #e5ecf6;
+        stroke-width: .38px;
+      }
+
+      .cls-4 {
+        font-size: 10.51px;
+      }
+
+      .cls-4, .cls-5, .cls-6, .cls-7, .cls-8 {
+        fill: #2a3f5f;
+        font-family: LiberationSans, 'Liberation Sans';
+      }
+
+      .cls-9 {
+        fill: #ec4899;
+      }
+
+      .cls-10 {
+        fill: #f97316;
+      }
+
+      .cls-11 {
+        fill: #3b82f6;
+      }
+
+      .cls-12 {
+        clip-path: url(#clippath-11);
+      }
+
+      .cls-13 {
+        clip-path: url(#clippath-10);
+      }
+
+      .cls-14 {
+        clip-path: url(#clippath-12);
+      }
+
+      .cls-15 {
+        clip-path: url(#clippath-1);
+      }
+
+      .cls-16 {
+        clip-path: url(#clippath-3);
+      }
+
+      .cls-17 {
+        clip-path: url(#clippath-4);
+      }
+
+      .cls-18 {
+        clip-path: url(#clippath-2);
+      }
+
+      .cls-19 {
+        clip-path: url(#clippath-7);
+      }
+
+      .cls-20 {
+        clip-path: url(#clippath-6);
+      }
+
+      .cls-21 {
+        clip-path: url(#clippath-9);
+      }
+
+      .cls-22 {
+        clip-path: url(#clippath-8);
+      }
+
+      .cls-23 {
+        clip-path: url(#clippath-5);
+      }
+
+      .cls-24 {
+        fill: #e2e8f0;
+      }
+
+      .cls-5 {
+        font-size: 6.75px;
+      }
+
+      .cls-6 {
+        font-size: 9.76px;
+      }
+
+      .cls-7 {
+        font-size: 8.25px;
+      }
+
+      .cls-8 {
+        font-size: 9.01px;
+      }
+
+      .cls-25 {
+        fill: #fff;
+      }
+
+      .cls-26 {
+        font-family: LiberationSerif, 'Liberation Serif';
+        font-size: 9.61px;
+      }
+
+      .cls-27 {
+        fill: #6366f1;
+      }
+
+      .cls-28 {
+        fill: #1e293b;
+      }
+
+      .cls-3 {
+        stroke: #fff;
+        stroke-width: .75px;
+      }
+
+      .cls-29 {
+        fill: #ef4444;
+      }
+
+      .cls-30 {
+        fill: #10b981;
+      }
+
+      .cls-31 {
+        fill: #f59e0b;
+      }
+
+      .cls-32 {
+        fill: #e5ecf6;
+      }
+
+      .cls-33 {
+        clip-path: url(#clippath);
+      }
+
+      .cls-34 {
+        fill: #64748b;
+      }
+
+      .cls-35 {
+        fill: #8b5cf6;
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="cls-1" width="863" height="674.64"/>
+    </clipPath>
+    <clipPath id="clippath-1">
+      <rect class="cls-1" width="863" height="674.64"/>
+    </clipPath>
+    <clipPath id="clippath-2">
+      <rect class="cls-1" x="75.04" y="300.92" width="348.65" height="209.37"/>
+    </clipPath>
+    <clipPath id="clippath-3">
+      <rect class="cls-1" width="863" height="674.64"/>
+    </clipPath>
+    <clipPath id="clippath-4">
+      <rect class="cls-1" x="484.33" y="300.92" width="348.65" height="209.37"/>
+    </clipPath>
+    <clipPath id="clippath-5">
+      <rect class="cls-1" width="863" height="674.64"/>
+    </clipPath>
+    <clipPath id="clippath-6">
+      <rect class="cls-1" x="75.04" y="60.03" width="348.65" height="209.37"/>
+    </clipPath>
+    <clipPath id="clippath-7">
+      <rect class="cls-1" width="863" height="674.64"/>
+    </clipPath>
+    <clipPath id="clippath-8">
+      <rect class="cls-1" x="484.33" y="60.03" width="348.65" height="209.37"/>
+    </clipPath>
+    <clipPath id="clippath-9">
+      <rect class="cls-1" width="863" height="674.64"/>
+    </clipPath>
+    <clipPath id="clippath-10">
+      <rect class="cls-1" x="70.17" y="564.33" width="767.69" height="36.02"/>
+    </clipPath>
+    <clipPath id="clippath-11">
+      <rect class="cls-1" width="863" height="674.64"/>
+    </clipPath>
+    <clipPath id="clippath-12">
+      <rect class="cls-1" width="863" height="674.64"/>
+    </clipPath>
+  </defs>
+  <g class="cls-33">
+    <rect class="cls-25" width="863" height="675.39"/>
+  </g>
+  <g class="cls-15">
+    <rect class="cls-32" x="75.04" y="300.92" width="348.65" height="209.37"/>
+    <rect class="cls-32" x="484.33" y="300.92" width="348.65" height="209.37"/>
+    <rect class="cls-32" x="75.04" y="60.03" width="348.65" height="209.37"/>
+    <rect class="cls-32" x="484.33" y="60.03" width="348.65" height="209.37"/>
+    <line class="cls-3" x1="105.57" y1="300.92" x2="105.57" y2="510.3"/>
+    <line class="cls-3" x1="166.62" y1="300.92" x2="166.62" y2="510.3"/>
+    <line class="cls-3" x1="228.34" y1="300.92" x2="228.34" y2="510.3"/>
+    <line class="cls-3" x1="290.75" y1="300.92" x2="290.75" y2="510.3"/>
+    <line class="cls-3" x1="353.15" y1="300.92" x2="353.15" y2="510.3"/>
+    <line class="cls-3" x1="414.2" y1="300.92" x2="414.2" y2="510.3"/>
+    <line class="cls-3" x1="75.04" y1="488.56" x2="423.7" y2="488.56"/>
+    <line class="cls-3" x1="75.04" y1="466.65" x2="423.7" y2="466.65"/>
+    <line class="cls-3" x1="75.04" y1="437.7" x2="423.7" y2="437.7"/>
+    <line class="cls-3" x1="75.04" y1="415.79" x2="423.7" y2="415.79"/>
+    <line class="cls-3" x1="75.04" y1="393.89" x2="423.7" y2="393.89"/>
+    <line class="cls-3" x1="75.04" y1="364.93" x2="423.7" y2="364.93"/>
+    <line class="cls-3" x1="75.04" y1="343.02" x2="423.7" y2="343.02"/>
+    <line class="cls-3" x1="75.04" y1="321.12" x2="423.7" y2="321.12"/>
+  </g>
+  <g class="cls-18">
+    <rect class="cls-9" x="262.8" y="443.96" width="3.04" height="2055.36"/>
+    <rect class="cls-2" x="262.8" y="443.96" width="3.04" height="2055.36"/>
+    <rect class="cls-9" x="406.6" y="428.45" width="3.04" height="2070.88"/>
+    <rect class="cls-2" x="406.6" y="428.45" width="3.04" height="2070.88"/>
+    <rect class="cls-27" x="79.98" y="412.49" width="3.04" height="2086.83"/>
+    <rect class="cls-2" x="79.98" y="412.49" width="3.04" height="2086.83"/>
+    <rect class="cls-27" x="101.01" y="414.86" width="3.04" height="2084.47"/>
+    <rect class="cls-2" x="101.01" y="414.86" width="3.04" height="2084.47"/>
+    <rect class="cls-27" x="122.04" y="414.86" width="3.04" height="2084.47"/>
+    <rect class="cls-2" x="122.04" y="414.86" width="3.04" height="2084.47"/>
+    <rect class="cls-27" x="162.06" y="405.38" width="3.04" height="2093.94"/>
+    <rect class="cls-2" x="162.06" y="405.38" width="3.04" height="2093.94"/>
+    <rect class="cls-27" x="182.41" y="414.86" width="3.04" height="2084.47"/>
+    <rect class="cls-2" x="182.41" y="414.86" width="3.04" height="2084.47"/>
+    <rect class="cls-10" x="104.05" y="416.11" width="3.04" height="2083.21"/>
+    <rect class="cls-2" x="104.05" y="416.11" width="3.04" height="2083.21"/>
+    <rect class="cls-10" x="144.07" y="416.43" width="3.04" height="2082.89"/>
+    <rect class="cls-2" x="144.07" y="416.43" width="3.04" height="2082.89"/>
+    <rect class="cls-29" x="107.09" y="408.99" width="3.04" height="2090.33"/>
+    <rect class="cls-2" x="107.09" y="408.99" width="3.04" height="2090.33"/>
+    <rect class="cls-29" x="147.11" y="415.48" width="3.04" height="2083.84"/>
+    <rect class="cls-2" x="147.11" y="415.48" width="3.04" height="2083.84"/>
+    <rect class="cls-29" x="168.13" y="403.83" width="3.04" height="2095.49"/>
+    <rect class="cls-2" x="168.13" y="403.83" width="3.04" height="2095.49"/>
+    <rect class="cls-24" x="110.13" y="422.45" width="3.04" height="2076.87"/>
+    <rect class="cls-2" x="110.13" y="422.45" width="3.04" height="2076.87"/>
+    <rect class="cls-24" x="171.17" y="415.48" width="3.04" height="2083.84"/>
+    <rect class="cls-2" x="171.17" y="415.48" width="3.04" height="2083.84"/>
+  </g>
+  <g class="cls-16">
+    <text class="cls-8" transform="translate(87.04 520.05)"><tspan x="0" y="0">Jan 2009</tspan></text>
+    <text class="cls-8" transform="translate(148.34 520.05)"><tspan x="0" y="0">Apr 2009</tspan></text>
+    <text class="cls-8" transform="translate(211.32 520.05)"><tspan x="0" y="0">Jul 2009</tspan></text>
+    <text class="cls-8" transform="translate(272.48 520.05)"><tspan x="0" y="0">Oct 2009</tspan></text>
+    <text class="cls-8" transform="translate(334.63 520.05)"><tspan x="0" y="0">Jan 2010</tspan></text>
+    <text class="cls-8" transform="translate(395.93 520.05)"><tspan x="0" y="0">Apr 2010</tspan></text>
+    <text class="cls-8" transform="translate(54.26 491.71)"><tspan x="0" y="0">1000</tspan></text>
+    <text class="cls-5" transform="translate(70.54 469.01)"><tspan x="0" y="0">2</tspan></text>
+    <text class="cls-5" transform="translate(70.54 440.06)"><tspan x="0" y="0">5</tspan></text>
+    <text class="cls-8" transform="translate(59.77 418.95)"><tspan x="0" y="0">10k</tspan></text>
+    <text class="cls-5" transform="translate(70.54 396.25)"><tspan x="0" y="0">2</tspan></text>
+    <text class="cls-5" transform="translate(70.54 367.29)"><tspan x="0" y="0">5</tspan></text>
+    <text class="cls-8" transform="translate(54.77 346.18)"><tspan x="0" y="0">100k</tspan></text>
+    <text class="cls-5" transform="translate(70.54 323.48)"><tspan x="0" y="0">2</tspan></text>
+    <line class="cls-3" x1="548.63" y1="300.92" x2="548.63" y2="510.3"/>
+    <line class="cls-3" x1="635.79" y1="300.92" x2="635.79" y2="510.3"/>
+    <line class="cls-3" x1="724.39" y1="300.92" x2="724.39" y2="510.3"/>
+    <line class="cls-3" x1="811.55" y1="300.92" x2="811.55" y2="510.3"/>
+    <line class="cls-3" x1="484.33" y1="488.56" x2="832.98" y2="488.56"/>
+    <line class="cls-3" x1="484.33" y1="466.65" x2="832.98" y2="466.65"/>
+    <line class="cls-3" x1="484.33" y1="437.7" x2="832.98" y2="437.7"/>
+    <line class="cls-3" x1="484.33" y1="415.79" x2="832.98" y2="415.79"/>
+    <line class="cls-3" x1="484.33" y1="393.89" x2="832.98" y2="393.89"/>
+    <line class="cls-3" x1="484.33" y1="364.93" x2="832.98" y2="364.93"/>
+    <line class="cls-3" x1="484.33" y1="343.02" x2="832.98" y2="343.02"/>
+    <line class="cls-3" x1="484.33" y1="321.12" x2="832.98" y2="321.12"/>
+  </g>
+  <g class="cls-17">
+    <rect class="cls-34" x="488.62" y="491.89" width="3.12" height="2007.44"/>
+    <rect class="cls-2" x="488.62" y="491.89" width="3.12" height="2007.44"/>
+    <rect class="cls-9" x="491.74" y="366.29" width="3.11" height="2133.04"/>
+    <rect class="cls-2" x="491.74" y="366.29" width="3.11" height="2133.04"/>
+    <rect class="cls-27" x="494.85" y="368.26" width="3.12" height="2131.06"/>
+    <rect class="cls-2" x="494.85" y="368.26" width="3.12" height="2131.06"/>
+    <rect class="cls-30" x="497.97" y="429.89" width="3.11" height="2069.43"/>
+    <rect class="cls-2" x="497.97" y="429.89" width="3.11" height="2069.43"/>
+    <rect class="cls-10" x="501.09" y="335.47" width="3.11" height="2163.85"/>
+    <rect class="cls-2" x="501.09" y="335.47" width="3.11" height="2163.85"/>
+    <rect class="cls-28" x="504.2" y="362.91" width="3.12" height="2136.41"/>
+    <rect class="cls-2" x="504.2" y="362.91" width="3.12" height="2136.41"/>
+    <rect class="cls-28" x="547.07" y="395.67" width="3.11" height="2103.65"/>
+    <rect class="cls-2" x="547.07" y="395.67" width="3.11" height="2103.65"/>
+    <rect class="cls-29" x="507.32" y="349.84" width="3.11" height="2149.49"/>
+    <rect class="cls-2" x="507.32" y="349.84" width="3.11" height="2149.49"/>
+    <rect class="cls-24" x="510.44" y="386.33" width="3.12" height="2112.99"/>
+    <rect class="cls-2" x="510.44" y="386.33" width="3.12" height="2112.99"/>
+    <rect class="cls-11" x="513.56" y="412.21" width="3.11" height="2087.12"/>
+    <rect class="cls-2" x="513.56" y="412.21" width="3.11" height="2087.12"/>
+    <rect class="cls-31" x="516.67" y="311.39" width="3.12" height="2187.93"/>
+    <rect class="cls-2" x="516.67" y="311.39" width="3.12" height="2187.93"/>
+    <rect class="cls-31" x="822.46" y="378.44" width="3.11" height="2120.88"/>
+    <rect class="cls-2" x="822.46" y="378.44" width="3.11" height="2120.88"/>
+    <rect class="cls-35" x="519.8" y="345.35" width="3.11" height="2153.97"/>
+    <rect class="cls-2" x="519.8" y="345.35" width="3.11" height="2153.97"/>
+  </g>
+  <g class="cls-23">
+    <text class="cls-8" transform="translate(528.85 520.05)"><tspan x="0" y="0">May 2020</tspan></text>
+    <text class="cls-8" transform="translate(618.77 520.05)"><tspan x="0" y="0">Jul 2020</tspan></text>
+    <text class="cls-8" transform="translate(705.11 520.05)"><tspan x="0" y="0">Sep 2020</tspan></text>
+    <text class="cls-8" transform="translate(792.28 520.05)"><tspan x="0" y="0">Nov 2020</tspan></text>
+    <line class="cls-3" x1="88.69" y1="60.03" x2="88.69" y2="269.41"/>
+    <line class="cls-3" x1="140.64" y1="60.03" x2="140.64" y2="269.41"/>
+    <line class="cls-3" x1="194.34" y1="60.03" x2="194.34" y2="269.41"/>
+    <line class="cls-3" x1="248.05" y1="60.03" x2="248.05" y2="269.41"/>
+    <line class="cls-3" x1="302.64" y1="60.03" x2="302.64" y2="269.41"/>
+    <line class="cls-3" x1="356.34" y1="60.03" x2="356.34" y2="269.41"/>
+    <line class="cls-3" x1="410.05" y1="60.03" x2="410.05" y2="269.41"/>
+    <line class="cls-3" x1="75.04" y1="247.67" x2="423.7" y2="247.67"/>
+    <line class="cls-3" x1="75.04" y1="225.76" x2="423.7" y2="225.76"/>
+    <line class="cls-3" x1="75.04" y1="196.81" x2="423.7" y2="196.81"/>
+    <line class="cls-3" x1="75.04" y1="174.9" x2="423.7" y2="174.9"/>
+    <line class="cls-3" x1="75.04" y1="153" x2="423.7" y2="153"/>
+    <line class="cls-3" x1="75.04" y1="124.04" x2="423.7" y2="124.04"/>
+    <line class="cls-3" x1="75.04" y1="102.13" x2="423.7" y2="102.13"/>
+    <line class="cls-3" x1="75.04" y1="80.23" x2="423.7" y2="80.23"/>
+  </g>
+  <g class="cls-20">
+    <rect class="cls-34" x="77.78" y="258.94" width="7.28" height="1999.5"/>
+    <rect class="cls-2" x="77.78" y="258.94" width="7.28" height="1999.5"/>
+    <rect class="cls-9" x="164.29" y="207.19" width="7.28" height="2051.25"/>
+    <rect class="cls-2" x="164.29" y="207.19" width="7.28" height="2051.25"/>
+    <rect class="cls-27" x="386.39" y="172.18" width="7.28" height="2086.25"/>
+    <rect class="cls-2" x="386.39" y="172.18" width="7.28" height="2086.25"/>
+    <rect class="cls-27" x="413.68" y="159.08" width="7.28" height="2099.36"/>
+    <rect class="cls-2" x="413.68" y="159.08" width="7.28" height="2099.36"/>
+  </g>
+  <g class="cls-19">
+    <text class="cls-8" transform="translate(70.17 279.16)"><tspan x="0" y="0">Jan 1991</tspan></text>
+    <text class="cls-8" transform="translate(121.62 279.16)"><tspan x="0" y="0">Mar 1991</tspan></text>
+    <text class="cls-8" transform="translate(174.57 279.16)"><tspan x="0" y="0">May 1991</tspan></text>
+    <text class="cls-8" transform="translate(231.03 279.16)"><tspan x="0" y="0">Jul 1991</tspan></text>
+    <text class="cls-8" transform="translate(283.36 279.16)"><tspan x="0" y="0">Sep 1991</tspan></text>
+    <text class="cls-8" transform="translate(337.07 279.16)"><tspan x="0" y="0">Nov 1991</tspan></text>
+    <text class="cls-8" transform="translate(391.52 279.16)"><tspan x="0" y="0">Jan 1992</tspan></text>
+    <text class="cls-8" transform="translate(54.26 250.82)"><tspan x="0" y="0">1000</tspan></text>
+    <text class="cls-5" transform="translate(70.54 228.12)"><tspan x="0" y="0">2</tspan></text>
+    <text class="cls-5" transform="translate(70.54 199.17)"><tspan x="0" y="0">5</tspan></text>
+    <text class="cls-8" transform="translate(59.77 178.06)"><tspan x="0" y="0">10k</tspan></text>
+    <text class="cls-5" transform="translate(70.54 155.36)"><tspan x="0" y="0">2</tspan></text>
+    <text class="cls-5" transform="translate(70.54 126.4)"><tspan x="0" y="0">5</tspan></text>
+    <text class="cls-8" transform="translate(54.77 105.29)"><tspan x="0" y="0">100k</tspan></text>
+    <text class="cls-5" transform="translate(70.54 82.59)"><tspan x="0" y="0">2</tspan></text>
+    <line class="cls-3" x1="519.42" y1="60.03" x2="519.42" y2="269.41"/>
+    <line class="cls-3" x1="589.61" y1="60.03" x2="589.61" y2="269.41"/>
+    <line class="cls-3" x1="659.8" y1="60.03" x2="659.8" y2="269.41"/>
+    <line class="cls-3" x1="728.46" y1="60.03" x2="728.46" y2="269.41"/>
+    <line class="cls-3" x1="797.89" y1="60.03" x2="797.89" y2="269.41"/>
+    <line class="cls-3" x1="484.33" y1="247.67" x2="832.98" y2="247.67"/>
+    <line class="cls-3" x1="484.33" y1="225.76" x2="832.98" y2="225.76"/>
+    <line class="cls-3" x1="484.33" y1="196.81" x2="832.98" y2="196.81"/>
+    <line class="cls-3" x1="484.33" y1="174.9" x2="832.98" y2="174.9"/>
+    <line class="cls-3" x1="484.33" y1="153" x2="832.98" y2="153"/>
+    <line class="cls-3" x1="484.33" y1="124.04" x2="832.98" y2="124.04"/>
+    <line class="cls-3" x1="484.33" y1="102.13" x2="832.98" y2="102.13"/>
+    <line class="cls-3" x1="484.33" y1="80.23" x2="832.98" y2="80.23"/>
+  </g>
+  <g class="cls-22">
+    <rect class="cls-27" x="491.35" y="164.72" width="14.04" height="2093.71"/>
+    <rect class="cls-2" x="491.35" y="164.72" width="14.04" height="2093.71"/>
+    <rect class="cls-30" x="505.39" y="227.38" width="14.03" height="2031.05"/>
+    <rect class="cls-2" x="505.39" y="227.38" width="14.03" height="2031.05"/>
+    <rect class="cls-30" x="575.58" y="224.22" width="14.03" height="2034.21"/>
+    <rect class="cls-2" x="575.58" y="224.22" width="14.03" height="2034.21"/>
+    <rect class="cls-30" x="783.85" y="217.47" width="14.04" height="2040.96"/>
+    <rect class="cls-2" x="783.85" y="217.47" width="14.04" height="2040.96"/>
+    <rect class="cls-10" x="519.42" y="176.52" width="14.04" height="2081.91"/>
+    <rect class="cls-2" x="519.42" y="176.52" width="14.04" height="2081.91"/>
+    <rect class="cls-10" x="589.61" y="176.52" width="14.04" height="2081.91"/>
+    <rect class="cls-2" x="589.61" y="176.52" width="14.04" height="2081.91"/>
+    <rect class="cls-28" x="811.93" y="172.18" width="14.04" height="2086.25"/>
+    <rect class="cls-2" x="811.93" y="172.18" width="14.04" height="2086.25"/>
+  </g>
+  <g class="cls-21">
+    <text class="cls-8" transform="translate(502.4 279.16)"><tspan x="0" y="0">Jul 2001</tspan></text>
+    <text class="cls-8" transform="translate(571.34 279.16)"><tspan x="0" y="0">Oct 2001</tspan></text>
+    <text class="cls-8" transform="translate(641.27 279.16)"><tspan x="0" y="0">Jan 2002</tspan></text>
+    <text class="cls-8" transform="translate(710.19 279.16)"><tspan x="0" y="0">Apr 2002</tspan></text>
+    <text class="cls-8" transform="translate(780.87 279.16)"><tspan x="0" y="0">Jul 2002</tspan></text>
+    <rect class="cls-25" x="70.17" y="564.33" width="767.69" height="36.02"/>
+  </g>
+  <g class="cls-13">
+    <text class="cls-6" transform="translate(71.67 577.01)"><tspan x="0" y="0">Industry T</tspan></text>
+    <text class="cls-6" transform="translate(114.68 577.01)"><tspan x="0" y="0">itle</tspan></text>
+    <text class="cls-7" transform="translate(163.17 578.43)"><tspan x="0" y="0">Mining</tspan></text>
+    <rect class="cls-34" x="143.66" y="570.71" width="9.01" height="9.01"/>
+    <rect class="cls-2" x="143.66" y="570.71" width="9.01" height="9.01"/>
+    <text class="cls-7" transform="translate(221.26 578.43)"><tspan x="0" y="0">Other Services</tspan></text>
+    <rect class="cls-9" x="201.75" y="570.71" width="9.01" height="9.01"/>
+    <rect class="cls-2" x="201.75" y="570.71" width="9.01" height="9.01"/>
+    <text class="cls-7" transform="translate(310 578.43)"><tspan x="0" y="0">Manufacturing</tspan></text>
+    <rect class="cls-27" x="290.49" y="570.71" width="9.01" height="9.01"/>
+    <rect class="cls-2" x="290.49" y="570.71" width="9.01" height="9.01"/>
+    <text class="cls-7" transform="translate(396.09 578.43)"><tspan x="0" y="0">Information</tspan></text>
+    <rect class="cls-30" x="376.58" y="570.71" width="9.01" height="9.01"/>
+    <rect class="cls-2" x="376.58" y="570.71" width="9.01" height="9.01"/>
+    <text class="cls-7" transform="translate(471.16 578.43)"><tspan x="0" y="0">T</tspan></text>
+    <text class="cls-7" transform="translate(475.89 578.43)"><tspan x="0" y="0">rade, T</tspan></text>
+    <text class="cls-7" transform="translate(501.74 578.43)"><tspan x="0" y="0">ransportation, &amp; Utilities</tspan></text>
+    <rect class="cls-10" x="451.64" y="570.71" width="9.01" height="9.01"/>
+    <rect class="cls-2" x="451.64" y="570.71" width="9.01" height="9.01"/>
+    <text class="cls-7" transform="translate(623.06 578.43)"><tspan x="0" y="0">Government</tspan></text>
+    <rect class="cls-28" x="603.55" y="570.71" width="9.01" height="9.01"/>
+    <rect class="cls-2" x="603.55" y="570.71" width="9.01" height="9.01"/>
+    <text class="cls-7" transform="translate(702.25 578.43)"><tspan x="0" y="0">Professional and Business Services</tspan></text>
+    <rect class="cls-29" x="682.74" y="570.71" width="9.01" height="9.01"/>
+    <rect class="cls-2" x="682.74" y="570.71" width="9.01" height="9.01"/>
+    <text class="cls-7" transform="translate(163.17 592.69)"><tspan x="0" y="0">Construction</tspan></text>
+    <rect class="cls-24" x="143.66" y="584.96" width="9.01" height="9.01"/>
+    <rect class="cls-2" x="143.66" y="584.96" width="9.01" height="9.01"/>
+    <text class="cls-7" transform="translate(243.29 592.69)"><tspan x="0" y="0">Financial Activities</tspan></text>
+    <rect class="cls-11" x="223.78" y="584.96" width="9.01" height="9.01"/>
+    <rect class="cls-2" x="223.78" y="584.96" width="9.01" height="9.01"/>
+    <text class="cls-7" transform="translate(345.34 592.69)"><tspan x="0" y="0">Leisure and Hospitality</tspan></text>
+    <rect class="cls-31" x="325.83" y="584.96" width="9.01" height="9.01"/>
+    <rect class="cls-2" x="325.83" y="584.96" width="9.01" height="9.01"/>
+    <text class="cls-7" transform="translate(463.01 592.69)"><tspan x="0" y="0">Private Education and Health Services</tspan></text>
+    <rect class="cls-35" x="443.5" y="584.96" width="9.01" height="9.01"/>
+    <rect class="cls-2" x="443.5" y="584.96" width="9.01" height="9.01"/>
+  </g>
+  <g class="cls-12">
+    <text class="cls-4" transform="translate(238.27 540.54)"><tspan x="0" y="0">Date</tspan></text>
+    <text class="cls-4" transform="translate(647.56 540.54)"><tspan x="0" y="0">Date</tspan></text>
+    <text class="cls-4" transform="translate(39.7 487.66) rotate(-90)"><tspan x="0" y="0">Monthly Dip Magnitude (Log Scale)</tspan></text>
+    <text class="cls-4" transform="translate(469.02 487.66) rotate(-90)"><tspan x="0" y="0">Monthly Dip Magnitude (Log Scale)</tspan></text>
+    <text class="cls-4" transform="translate(39.7 246.77) rotate(-90)"><tspan x="0" y="0">Monthly Dip Magnitude (Log Scale)</tspan></text>
+    <text class="cls-4" transform="translate(469.02 246.77) rotate(-90)"><tspan x="0" y="0">Monthly Dip Magnitude (Log Scale)</tspan></text>
+    <text class="cls-8" transform="translate(155.34 297.17)"><tspan x="0" y="0">Recession Period=2007-2009 Great Recession</tspan></text>
+    <text class="cls-8" transform="translate(568.84 297.17)"><tspan x="0" y="0">Recession Period=2020 COVID-19 Outbreak</tspan></text>
+    <text class="cls-8" transform="translate(167.35 56.28)"><tspan x="0" y="0">Recession Period=1990-1991 Recession</tspan></text>
+    <text class="cls-8" transform="translate(565.83 56.28)"><tspan x="0" y="0">Recession Period=2001-2003 Dot-Com &amp; 9/11</tspan></text>
+  </g>
+  <g class="cls-14">
+    <text class="cls-26" transform="translate(39.51 667.89)"><tspan x="0" y="0"> </tspan></text>
+  </g>
+</svg>
