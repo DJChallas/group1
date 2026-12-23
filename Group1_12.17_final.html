@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+
+
+
+<title> “Modeling Employment Trends and AI‑Driven White‑Collar Job Displacement in the USA” </title>
+
+<script src="Group1_12.17_final_files/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="Group1_12.17_final_files/bootstrap-3.3.5/css/bootstrap.min.css" rel="stylesheet" />
+<script src="Group1_12.17_final_files/bootstrap-3.3.5/js/bootstrap.min.js"></script>
+<script src="Group1_12.17_final_files/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
+<script src="Group1_12.17_final_files/bootstrap-3.3.5/shim/respond.min.js"></script>
+<style>h1 {font-size: 34px;}
+       h1.title {font-size: 38px;}
+       h2 {font-size: 30px;}
+       h3 {font-size: 24px;}
+       h4 {font-size: 18px;}
+       h5 {font-size: 16px;}
+       h6 {font-size: 12px;}
+       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
+       pre:not([class]) { background-color: white }</style>
+<script src="Group1_12.17_final_files/navigation-1.1/tabsets.js"></script>
+<link href="Group1_12.17_final_files/highlightjs-9.12.0/default.css" rel="stylesheet" />
+<script src="Group1_12.17_final_files/highlightjs-9.12.0/highlight.js"></script>
+
+<style type="text/css">
+  code{white-space: pre-wrap;}
+  span.smallcaps{font-variant: small-caps;}
+  span.underline{text-decoration: underline;}
+  div.column{display: inline-block; vertical-align: top; width: 50%;}
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+  ul.task-list{list-style: none;}
+    </style>
+
+<style type="text/css">code{white-space: pre;}</style>
+<script type="text/javascript">
+if (window.hljs) {
+  hljs.configure({languages: []});
+  hljs.initHighlightingOnLoad();
+  if (document.readyState && document.readyState === "complete") {
+    window.setTimeout(function() { hljs.initHighlighting(); }, 0);
+  }
+}
+</script>
+
+
+
+
+
+
+
+
+
+<style type = "text/css">
+.main-container {
+  max-width: 940px;
+  margin-left: auto;
+  margin-right: auto;
+}
+img {
+  max-width:100%;
+}
+.tabbed-pane {
+  padding-top: 12px;
+}
+.html-widget {
+  margin-bottom: 20px;
+}
+button.code-folding-btn:focus {
+  outline: none;
+}
+summary {
+  display: list-item;
+}
+details > summary > p:only-child {
+  display: inline;
+}
+pre code {
+  padding: 0;
+}
+</style>
+
+
+
+<!-- tabsets -->
+
+<style type="text/css">
+.tabset-dropdown > .nav-tabs {
+  display: inline-table;
+  max-height: 500px;
+  min-height: 44px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.tabset-dropdown > .nav-tabs > li.active:before, .tabset-dropdown > .nav-tabs.nav-tabs-open:before {
+  content: "\e259";
+  font-family: 'Glyphicons Halflings';
+  display: inline-block;
+  padding: 10px;
+  border-right: 1px solid #ddd;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
+  content: "\e258";
+  font-family: 'Glyphicons Halflings';
+  border: none;
+}
+
+.tabset-dropdown > .nav-tabs > li.active {
+  display: block;
+}
+
+.tabset-dropdown > .nav-tabs > li > a,
+.tabset-dropdown > .nav-tabs > li > a:focus,
+.tabset-dropdown > .nav-tabs > li > a:hover {
+  border: none;
+  display: inline-block;
+  border-radius: 4px;
+  background-color: transparent;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li {
+  display: block;
+  float: none;
+}
+
+.tabset-dropdown > .nav-tabs > li {
+  display: none;
+}
+</style>
+
+<!-- code folding -->
+
+
+
+
+</head>
+
+<body>
+
+
+<div class="container-fluid main-container">
+
+
+
+
+<div id="header">
+
+
+
+<h1 class="title toc-ignore"><center><br />
+“Modeling Employment Trends and AI‑Driven White‑Collar Job Displacement in the USA”<br />
+</center></h1>
+
+</div>
+
+
+<center>
+<p>Jonathan Acheampong, Casey Hallas, Shailesh Khose, Carlos Vera-Esquivel</p>
+December 18, 2026
+</center>
+<div id="abstract" class="section level1 unnumbered">
+<h1>Abstract</h1>
+<p>This project examines employment trends in Illinois (1990-2026) to explore the effects of artificial intelligence (AI) integration on white-collar employment by December 2030. Historical employment data from the Illinois Department of Employment Security will be analyzed for changes across industries, to identify periods of employment decline and for patterns associated with recession. Bureau of Labor Statistics Skills data and research papers will help create a job loss equation, with regression analysis and scenario modeling for estimating potential employment changes under full AI adoption, assuming no government or industry intervention occurs. This project will frame Illinois’ changing employment landscape to inform discussions about workforce preparation and economic resilience.</p>
+</div>
+<div id="introduction" class="section level1" number="1">
+<h1><span class="header-section-number">1</span> Introduction</h1>
+<p>To estimate potential AI-related job loss in the US we chose Illinois for its blend of agricultural and urban characteristics. If the chosen state were too rural it would lose generalizability for states with the largest US cities while Chicago sits at #3 in US population making Illinois an outstanding region to help simulate other urban states, statistically.</p>
+<p>Leading the Midwest in employment, with approximately 6.2 million people employed in Total Non-Farm jobs - 8% more than Ohio, 36% more than Michigan, and 87% more than Indiana (U.S. Bureau of Labor Statistics, November 2025) its workforce spans Financial Activities to Mining, with employment in all major industries under the BLS industry hierarchy. The state also ranks 3rd nationally in AI infrastructure, according to CNBC (see References), making it an important setting to examine how AI could reshape the rest of the US job market.</p>
+<div id="research-question" class="section level2" number="1.1">
+<h2><span class="header-section-number">1.1</span> Research Question</h2>
+<p>What is the estimated AI-related job loss in Illinois for December 2030 without government or industry intervention?</p>
+</div>
+</div>
+<div id="literature-review" class="section level1" number="2">
+<h1><span class="header-section-number">2</span> Literature Review</h1>
+<p>Synthesizing empirical findings from key economic and technological studies, including the International Labour Organization (ILO) Working Paper (Gmyrek et al., 2025), the CESifo study on task reallocations (Gathmann et al., 2024), and reports from the Economic Innovation Group (EIG) we map findings to reveal a clear consensus: generative AI does not impact the labor market uniformly. Instead, its effects are highly segmented by occupational category, depending on the routine, digital, or interpersonal nature of the underlying tasks.</p>
+<p>We will formalize a relationship for AI Job Loss by considering raw technological exposure (<span class="math inline">\(E_i\)</span>), the potential for direct substitution (<span class="math inline">\(S_i\)</span>), and the shield of human-centric skills modeled as an Augmentation Buffer (<span class="math inline">\(A_i\)</span>). This approach highlights how highly digital, low-discretion roles (such as basic clerical support) face the highest risk of displacement, while highly exposed professional roles (such as developers or analytical experts) are instead augmented, boosting their productivity without replacing the need for human oversight and strategic responsibility.</p>
+<p>Approximately one-quarter of clerical tasks are highly exposed to automation and another half have medium exposure to generative AI, according to Gmyrek, P. et al. (2025), resulting in clerical work as the category with the highest share of highly exposed task. Professional &amp; Technical Roles face task-level transformation when AI augments cognitive outputs (writing, coding, legal analysis). “Most occupations and industries are only partially exposed to automation and are thus more likely to be complemented than substituted by GenAI” (Gmyrek P. et al., 2025, p.107). Managerial and Executive Tasks are expected to experience low displacement rates because cognitive tasks in leadership mostly rely on non-routine social interaction, negotiation, and strategic allocation of physical assets (Gathmann, C., et al., 2024). Specialized physical labor also limits replacement as long as costs remain high for machines to replace the cognition and dexterity required to perform the related job tasks.</p>
+<p>Deterministic Heuristic Mapping will be applied to a skill-based qualitative dataset for connecting independent variables to an empirical formula we’ve created to generate an <i>AI Job Loss Score</i> for each industry. The <i>AI Job Loss Score</i> will then be applied to our economic model through a programmatic Python pipeline.</p>
+</div>
+<div id="data-sources" class="section level1" number="3">
+<h1><span class="header-section-number">3</span> Data Sources</h1>
+<p>Two main datasets form our analysis. The first is employment data for Illinois, downloaded from The Illinois Department of Labor Security website as “Seasonally Adjusted Report in Excel format” (see References). We focused on the first tab from the Excel file - “Illinois-Super-Sectors 1990-Current” to aggregate the job market for our study. Unwanted rows were removed from the top of the spreadsheet to improve the import, after which the document was saved in a .csv format (see <strong><code>illinois.csv</code></strong> in Appendix A). The data features 11 industry employment levels with Total Non-farm data set aside because it’s a total of all the others.</p>
+<p>For job skills to apply to the Illinois industry divisions a dataset is taken from the Bureau of Labor Statistics website (see References), identified as “All skills tables in a single file (XLSX).” We isolated “Table 6.1 Top skills by major occupational group” and saved the spreadsheet to a csv file named <strong><code>skills.csv</code></strong> (see Appendix B).</p>
+</div>
+<div id="visualizing-illinois-employment-and-recessions" class="section level1" number="4">
+<h1><span class="header-section-number">4</span> Visualizing Illinois Employment and Recessions</h1>
+<style>
+.caption, p.caption, .figure .caption {
+    font-weight: bold !important;
+}
+</style>
+<div class="figure" style="text-align: center"><span style="display:block;" id="fig:figure1"></span>
+<img src="https://raw.githubusercontent.com/DJChallas/group1/main/figure1.svg" alt="Illinois Industry Employment (Feb 1990 - Aug 2026)" width="100%" />
+<p class="caption">
+Figure 4.1: Illinois Industry Employment (Feb 1990 - Aug 2026)
+</p>
+</div>
+<p>To begin our analysis we graph Illinois employment data for the entire range (Figure 4.1) in a line chart to visualize significant and correlated rises and falls over the times series. Industries correspond to distinct colors because they are frequently visualized together throughout the report.</p>
+<div class="figure" style="text-align: center"><span style="display:block;" id="fig:figure2"></span>
+<img src="https://raw.githubusercontent.com/DJChallas/group1/main/figure2.svg" alt="Correlation Matrix of Employment Trends (Feb 1900 - Aug 2026)" width="100%" />
+<p class="caption">
+Figure 4.2: Correlation Matrix of Employment Trends (Feb 1900 - Aug 2026)
+</p>
+</div>
+<p>Similarly, a pairwise Pearson Correlation Matrix (Figure 4.2) is created to map and understand how employment trends move in tandem. This measures the strength and direction of linear relationships between the monthly employment levels for each industry over the span (Feb 1990 to Aug 2026) of our data. The numerator (sample covariance) evaluates whether two industries deviate from their averages in the same direction at the same time. The denominator (sample standard deviation) standardizes the relationship dividing by the product of each industry’s internal volatility (variance). Strong positive correlation indicates two industries share closely aligned business cycles. No linear correlation indicates that growth or contraction trends have no linear relationship and strong negative correlation indicates a counter-cyclical relationship. The purpose of this visualization (programming in Appendix C) is to signify strong correlations between industry job losses, which will be measured with regression analysis and applied to our model.</p>
+<div id="isolating-recession-periods" class="section level2" number="4.1">
+<h2><span class="header-section-number">4.1</span> Isolating Recession Periods</h2>
+<div class="figure" style="text-align: center"><span style="display:block;" id="fig:figure3"></span>
+<img src="https://raw.githubusercontent.com/DJChallas/group1/main/figure3.svg" alt="3rd Percentage Job Losses Grouped by Historical Recession" width="100%" />
+<p class="caption">
+Figure 4.3: 3rd Percentage Job Losses Grouped by Historical Recession
+</p>
+</div>
+<p>Figure 4.3 establishes two new important features for our analysis utilizing a faceted grouped bar chart. First, it demonstrates a time delay between industry losses during recession periods. We will investigate this feature further to create quantitative data. For example, in the 1990-1991 Recession “Other Services” job losses lead “Manufacturing” by a significant number of months. Similarly, The COVID recession shows outspaced shocks to “Government” along with “Leisure and Hospitality.” A log scale is applied to y-axis to conform job loss during the COVID period to other recessions. This visualization plots only the 3rd percentile of job losses inside the full time series to isolate windows for historical recession (1990-01-01 through 1992-06-01, 2001-01-01 through 2003-12-01, 2007-12-01 through 2010-06-01 and 2020-04-01 through 2020-11-01), excluding the others. The time periods are then matched with recession periods in the historical record (Google, 2026).</p>
+<table>
+<colgroup>
+<col width="25%" />
+<col width="25%" />
+<col width="25%" />
+<col width="25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th align="left">Recession Name</th>
+<th align="left">Start Date</th>
+<th align="left">End Date</th>
+<th align="left">Brief Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left"><strong>1990-1991 Recession</strong></td>
+<td align="left">1990-01-01</td>
+<td align="left">1992-06-01</td>
+<td align="left">Mild contraction influenced by tight monetary policy, the Gulf War oil shock, and real estate corrections.</td>
+</tr>
+<tr class="even">
+<td align="left"><strong>2001-2003 Dot-Com &amp; 9/11</strong></td>
+<td align="left">2001-01-01</td>
+<td align="left">2003-12-01</td>
+<td align="left">Unwinding of extreme tech valuations compounded by the catastrophic disruption of the Sept 11 attacks.</td>
+</tr>
+<tr class="odd">
+<td align="left"><strong>2007-2009 Great Recession</strong></td>
+<td align="left">2007-12-01</td>
+<td align="left">2010-06-01</td>
+<td align="left">Systemic subprime mortgage collapse causing a severe credit freeze and global financial crisis.</td>
+</tr>
+<tr class="even">
+<td align="left"><strong>2020 COVID-19 Outbreak</strong></td>
+<td align="left">2020-04-01</td>
+<td align="left">2020-11-01</td>
+<td align="left">Unprecedented public health freeze of commercial spaces and face-to-face services.</td>
+</tr>
+</tbody>
+</table>
+<center>
+<b>Table 1: Illinois Historical Recession Windows</b>
+</center>
+</div>
+<div id="creating-cross-industry-job-loss-multipliers" class="section level2" number="4.2">
+<h2><span class="header-section-number">4.2</span> Creating Cross-Industry Job Loss Multipliers</h2>
+<div class="figure" style="text-align: center"><span style="display:block;" id="fig:figure4"></span>
+<img src="https://raw.githubusercontent.com/DJChallas/group1/main/figure4.svg" alt=" Heatmap of Job Loss During Historical Recessions" width="100%" />
+<p class="caption">
+Figure 4.4:  Heatmap of Job Loss During Historical Recessions
+</p>
+</div>
+<p>The heatmap in Figure 4.4 is representative of data we’ll harvest for our model. Job loss has been isolated to the historical time periods, and from these windows we will generate numerical values for cross-industry job loss. Strong examples are 25.86% in Construction from the 2007-2009 Great Recession, 16.2% in Information from the 2001-2003 Dot-Com &amp; 9/11 Recession and 17.93% in Manufacturing from the 2001-2003 Dot-Com &amp; 9/11 Recession. To create the cross-industry job loss multipliers, we quantify employment loss during the specified time series using an Autoregressive Distributed Lag (ARDL(1,1)) framework. By estimating these models with Newey-West robust standard errors, we isolate the immediate, lagged, and feedback elasticities for how losses in a ‘leader’ sector (e.g., Financial Activities) systematically transmit to, and trigger, secondary layoffs inside related ‘follower’ sectors (e.g., Other Services). A resulting dataframe has been created and available as <strong><code>illinois_industry_spillover_multipliers.csv</code></strong> in Appendix D for our <i>Cross-Industry Job Loss Multipliers</i>.</p>
+</div>
+</div>
+<div id="an-ai-job-loss-equation" class="section level1" number="5">
+<h1><span class="header-section-number">5</span> An AI Job Loss Equation</h1>
+<p>From our literature review we’ve created an AI job loss equation to generate values for our economic model:
+<span class="math display">\[L_i = (E_i \times S_i) \times (1 - A_i)\]</span>
+Where:</p>
+<ul>
+<li><p><span class="math inline">\(L_i\)</span> = Final Susceptibility &amp; Loss Score for occupation/industry <span class="math inline">\(i\)</span></p></li>
+<li><p><span class="math inline">\(E_i\)</span> = Exposure Score (proportion of tasks compatible with LLMs) 0.0 to 1.0</p></li>
+<li><p><span class="math inline">\(S_i\)</span> = Substitution Potential (likelihood of headcount reduction/displacement) 0.0 to 1.0</p></li>
+<li><p><span class="math inline">\(A_i\)</span> = Augmentation Buffer (human-centric protective factor) 0.0 to 1.0</p></li>
+</ul>
+<p>Python deterministic heuristic mapping is applied to the Illinois industry list (Appendix E) generating a framework for integrating skills data from BLS. Below, Table 2 demonstrates the variable calculations by connecting our <strong><code>illinois.csv</code></strong> and <strong><code>skills.csv</code></strong> with the “AI Job Loss Equation,” resulting in a new data set called <strong><code>final_illinois_ai_job_loss_estimates.csv</code></strong> (Appendix F). The resulting <i>AI Loss Scores</i> will be applied to our economic model, as data, visualized as a series of logistic curves applied to each industry.</p>
+<table>
+<colgroup>
+<col width="14%" />
+<col width="17%" />
+<col width="17%" />
+<col width="17%" />
+<col width="14%" />
+<col width="17%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th align="left">Industry</th>
+<th align="center">Exposure<br><span class="math inline">\(E_i\)</span></th>
+<th align="center">Substitution<br><span class="math inline">\(S_i\)</span></th>
+<th align="center">Augmentation<br><span class="math inline">\(A_i\)</span></th>
+<th align="left">Justification</th>
+<th align="center">Loss Score<br><span class="math inline">\(L_i\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left"><span style="display: inline-block; width: 220px;"> Construction</td>
+<td align="center"><span style="display: inline-block; width: 90px;"> <code>0.15</code></td>
+<td align="center"><span style="display: inline-block; width: 90px;"><code>0.20</code></td>
+<td align="center"><span style="display: inline-block; width: 90px;"> <code>0.90</code></td>
+<td align="left"><span style="display: inline-block; width: 220px;"> Minimal technical exposure, high spatial manual requirements, and on-site physical task dependencies.</td>
+<td align="center"><span style="display: inline-block; width: 90px;"> <strong><code>0.0030</code></strong></td>
+</tr>
+<tr class="even">
+<td align="left">Education / Health / Medical</td>
+<td align="center"><code>0.60</code></td>
+<td align="center"><code>0.30</code></td>
+<td align="center"><code>0.85</code></td>
+<td align="left">Strongly insulated by high-touch patient care, teaching execution, and high legal liability.</td>
+<td align="center"><strong><code>0.0270</code></strong></td>
+</tr>
+<tr class="odd">
+<td align="left">Financial / Insurance / Finance</td>
+<td align="center"><code>0.88</code></td>
+<td align="center"><code>0.80</code></td>
+<td align="center"><code>0.30</code></td>
+<td align="left">High digital reliance with routine transactions; protected by moderate advisory relationships.</td>
+<td align="center"><strong><code>0.4928</code></strong></td>
+</tr>
+<tr class="even">
+<td align="left">Government</td>
+<td align="center"><code>0.75</code></td>
+<td align="center"><code>0.70</code></td>
+<td align="center"><code>0.40</code></td>
+<td align="left">Relies on structured administrative paperwork, partially shielded by policy execution rules.</td>
+<td align="center"><strong><code>0.3150</code></strong></td>
+</tr>
+<tr class="odd">
+<td align="left">Information</td>
+<td align="center"><code>0.92</code></td>
+<td align="center"><code>0.50</code></td>
+<td align="center"><code>0.75</code></td>
+<td align="left">Extremely high technical task overlap; strongly shielded by creative and verification requirements.</td>
+<td align="center"><strong><code>0.1150</code></strong></td>
+</tr>
+<tr class="even">
+<td align="left">Leisure / Hospitality / Accommodation</td>
+<td align="center"><code>0.40</code></td>
+<td align="center"><code>0.60</code></td>
+<td align="center"><code>0.55</code></td>
+<td align="left">In-person services protected by direct physical host interactions and food preparation.</td>
+<td align="center"><strong><code>0.1080</code></strong></td>
+</tr>
+<tr class="odd">
+<td align="left">Manufacturing</td>
+<td align="center"><code>0.30</code></td>
+<td align="center"><code>0.65</code></td>
+<td align="center"><code>0.50</code></td>
+<td align="left">Transitioning physical processes with some routine physical-digital execution elements.</td>
+<td align="center"><strong><code>0.0975</code></strong></td>
+</tr>
+<tr class="even">
+<td align="left">Mining</td>
+<td align="center"><code>0.15</code></td>
+<td align="center"><code>0.20</code></td>
+<td align="center"><code>0.90</code></td>
+<td align="left">High physical task dependencies, specialized manual machinery operations, and negligible language-model exposure.</td>
+<td align="center"><strong><code>0.0030</code></strong></td>
+</tr>
+<tr class="odd">
+<td align="left">Other Services</td>
+<td align="center"><code>0.45</code></td>
+<td align="center"><code>0.50</code></td>
+<td align="center"><code>0.60</code></td>
+<td align="left">Variable interpersonal personal care and repair services keeping exposure minimal.</td>
+<td align="center"><strong><code>0.0900</code></strong></td>
+</tr>
+<tr class="even">
+<td align="left">Professional / Business Services</td>
+<td align="center"><code>0.85</code></td>
+<td align="center"><code>0.55</code></td>
+<td align="center"><code>0.70</code></td>
+<td align="left">High task compatibility with LLMs; complemented by high strategic oversight and critical validation.</td>
+<td align="center"><strong><code>0.1403</code></strong></td>
+</tr>
+</tbody>
+</table>
+<center>
+<b>Table 2: Summary of Deterministic Heuristics Mapping to Create <span class="math inline">\(L_i\)</span></b>
+</center>
+<div class="figure" style="text-align: center"><span style="display:block;" id="fig:figure5"></span>
+<img src="https://raw.githubusercontent.com/DJChallas/group1/main/figure5.svg" alt="Illinois Industry-Specific AI Displacement S-Curves" width="100%" />
+<p class="caption">
+Figure 5.1: Illinois Industry-Specific AI Displacement S-Curves
+</p>
+</div>
+<p>To generate the S-curve visualization of cumulative job displacement (Figure 5.1), we construct a multi-stage forecasting model that integrates 10 years of the most recent historical monthly employment data (Sep 2016–Aug 2026) into a dynamic technology adoption curve. First, we run an Ordinary Least Squares (OLS) regression on historical monthly employment data for each Illinois macro-sector to project baseline employment trajectories in the absence of AI (Appendix G). We then apply each sector’s specific Loss Score (<span class="math inline">\(L_i\)</span>), simulating the temporal path of losses by mapping <span class="math inline">\(L_i\)</span> onto a logistic S-curve (<span class="math inline">\(s_t\)</span>). The curve is defined by an adoption velocity (<span class="math inline">\(\alpha = 0.15\)</span>) and a December 2028 inflection point (<span class="math inline">\(t_0 = 26\)</span> months into the projection), allowing us to plot non-linear displacement onto a 52-month forecasting horizon (Appendix H).</p>
+</div>
+<div id="method-for-calculating-2030-job-loss" class="section level1" number="6">
+<h1><span class="header-section-number">6</span> Method for Calculating 2030 Job Loss</h1>
+<p>Our final model dynamically synthesizes historical labor patterns with technology diffusion to forecast December 2030. To ground the simulation we first establish a <i>business-as-usual</i> baseline for each industry in <strong><code>illinois.csv</code></strong> using OLS regression extrapolated from 10 years of the most recent historical monthly employment data (Sep 2016–Aug 2026). Next, we determined each sector’s vulnerability to AI displacement by mapping skill competencies from <strong><code>skills.csv</code></strong> for an overall AI susceptibility coefficient (<span class="math inline">\(L_i\)</span>). These primary displacement shocks are distributed across a 52-month timeline for each industry using non-linear logistic S-curves. Finally, the model accounts for systemic labor market dependencies: when primary shocks hit they trigger cascading job losses in dependent industries, also established with regression analysis, and timelines isolated through analysis. These secondary losses are recursively transmitted through spillover coefficients as “Cross-Industry Job Loss Multipliers” (which track immediate, lagged, and autoregressive impacts). Appendix I contains Python for our solution and Appendix J checks standard errors with regression tables. Our math for the model is clarified in Section 7.</p>
+</div>
+<div id="maths" class="section level1" number="7">
+<h1><span class="header-section-number">7</span> Maths</h1>
+<p>This section defines the mathematical models utilized to project Illinois’ industry employment destinations through December 2030 (<span class="math inline">\(t = 52\)</span>).</p>
+<div id="master-integration-equation" class="section level2" number="7.1">
+<h2><span class="header-section-number">7.1</span> Master Integration Equation</h2>
+<p>For any industry <span class="math inline">\(i\)</span> at month <span class="math inline">\(t\)</span>, the net remaining employment is governed by the subtraction of cumulative primary AI technological shocks and cumulative secondary recursive spillover impacts from the extrapolated linear <i>business-as-usual</i> baseline:</p>
+<p><span class="math display">\[Net\ Remaining\ Employment_{i, t} = E_{base, i, t} - \sum_{\tau=0}^{t} \Delta Primary\ Shock_{i, \tau} - \sum_{\tau=0}^{t} \Delta Secondary\ Spillover_{i, \tau}\]</span></p>
+<p>Where:</p>
+<ul>
+<li><p><span class="math inline">\(E_{base, i, t}\)</span> is the baseline linear trend capacity derived from historical <strong><code>illinois.csv</code></strong> data.</p></li>
+<li><p><span class="math inline">\(\Delta Primary\ Shock_{i, \tau}\)</span> is the incremental direct AI displacement at month <span class="math inline">\(\tau\)</span>).</p></li>
+<li><p><span class="math inline">\(\Delta Secondary\ Spillover_{i, \tau}\)</span> is the transmitted cross-industry economic shock calculated recursively via Newey-West regression multipliers for <strong><code>illinois_industry_spillover_multipliers.csv</code></strong>.</p></li>
+</ul>
+</div>
+<div id="baseline-ols-trend-e_base-i-t" class="section level2" number="7.2">
+<h2><span class="header-section-number">7.2</span> Baseline OLS Trend (<span class="math inline">\(E_{base, i, t}\)</span>)</h2>
+<p>To capture structural economic momentum, a rolling 10-year historical baseline regression (Sep 2016-Aug 2026) is estimated via Ordinary Least Squares (OLS) with employment data from <strong><code>illinois.csv</code></strong>:</p>
+<p><span class="math display">\[E_{base, i, t} = \beta_{0, i} + \beta_{1, i} \times Days_t\]</span></p>
+<p>Where:</p>
+<ul>
+<li><p><span class="math inline">\(\beta_{0, i}\)</span> represents the historical regression intercept.</p></li>
+<li><p><span class="math inline">\(\beta_{1, i}\)</span> represents the daily linear growth/decline coefficient for industry <span class="math inline">\(i\)</span>.</p></li>
+<li><p><span class="math inline">\(Days_t\)</span> represents the count of cumulative elapsed days from the baseline’s start to simulation month <span class="math inline">\(t\)</span>.</p></li>
+</ul>
+</div>
+<div id="s-curve-ai-shock-delta-primary-shock_i-t" class="section level2" number="7.3">
+<h2><span class="header-section-number">7.3</span> S-Curve AI Shock (<span class="math inline">\(\Delta Primary\ Shock_{i, t}\)</span>)</h2>
+<p>The direct job displacement path is simulated by routing the baseline capacities through a sector-specific AI susceptibility coefficient (<span class="math inline">\(L_i\)</span>) scaled by an economy-wide logistic technological diffusion curve (<span class="math inline">\(s_t\)</span>):</p>
+<p><span class="math display">\[Cumulative\ Displacement_{i, t} = E_{base, i, t} \times L_i \times s_t\]</span></p>
+<p>With the logistic S-curve defined as:</p>
+<p><span class="math display">\[s_t = \frac{1}{1 + e^{-\alpha (t - t_0)}}\]</span></p>
+<p>And the incremental shock at month <span class="math inline">\(t\)</span> bounded non-negatively as:</p>
+<p><span class="math display">\[\Delta Primary\ Shock_{i, t} = \max\left(0,\ Cumulative\ Displacement_{i, t} - \sum_{\tau=0}^{t-1} \Delta Primary\ Shock_{i, \tau}\right)\]</span></p>
+<p>Where:</p>
+<ul>
+<li><p><span class="math inline">\(L_i\)</span> represents the AI susceptibility index.</p></li>
+<li><p><span class="math inline">\(\alpha = 0.15\)</span> defines the technology adoption velocity.</p></li>
+<li><p><span class="math inline">\(t_0 = 26\)</span> represents the timeline midpoint (inflection point corresponding to December 2028).</p></li>
+</ul>
+</div>
+<div id="recursive-autoregressive-spillovers" class="section level2" number="7.4">
+<h2><span class="header-section-number">7.4</span> Recursive Autoregressive Spillovers</h2>
+<p>Secondary losses represent macro-level economic dependencies where primary contractions in a leader industry prompt systematic job losses inside related follower industries. The percentage contraction is determined dynamically via an Autoregressive Distributed Lag (ARDL(1,1)):</p>
+<p><span class="math display">\[\%\Delta E_{Follower, t} = \left(\%\Delta E_{Leader, t} \times |\beta_{0}|\right) + \left(\%\Delta E_{Leader, t-1} \times |\beta_{1}|\right) + \left(\%\Delta E_{Follower, t-1} \times |\phi|\right)\]</span></p>
+<p>Which is mapped back employment by scaling against the target follower baseline capacity:</p>
+<p><span class="math display">\[\Delta Secondary\ Spillover_{Follower, t} = \left(\frac{\%\Delta E_{Follower, t}}{100}\right) \times E_{base, Follower, t}\]</span></p>
+<p>Where:</p>
+<ul>
+<li><p><span class="math inline">\(\beta_{0}\)</span> represents the immediate structural multiplier elasticity.</p></li>
+<li><p><span class="math inline">\(\beta_{1}\)</span> represents the lagged structural multiplier elasticity.</p></li>
+<li><p><span class="math inline">\(\phi\)</span> represents the autoregressive follower lag modeling labor market frictional drag.</p></li>
+<li><p>All parameters <span class="math inline">\((\beta_0, \beta_1, \phi)\)</span> are estimated from historical macroeconomic contractions inside <strong><code>illinois_industry_spillover_multipliers.csv</code></strong>.</p></li>
+</ul>
+</div>
+</div>
+<div id="conclusion" class="section level1" number="8">
+<h1><span class="header-section-number">8</span> Conclusion</h1>
+<div class="figure" style="text-align: center"><span style="display:block;" id="fig:figure6"></span>
+<img src="https://raw.githubusercontent.com/DJChallas/group1/main/figure6.svg" alt="Final 2030 Estimates from Master Integration Equation" width="100%" />
+<p class="caption">
+Figure 8.1: Final 2030 Estimates from Master Integration Equation
+</p>
+</div>
+<div class="figure" style="text-align: center"><span style="display:block;" id="fig:figure7"></span>
+<img src="https://raw.githubusercontent.com/DJChallas/group1/main/figure7fnl.svg" alt="December 2030 Illinois Industry Job Loss Estimates" width="100%" />
+<p class="caption">
+Figure 8.2: December 2030 Illinois Industry Job Loss Estimates
+</p>
+</div>
+<table>
+<colgroup>
+<col width="29%" />
+<col width="8%" />
+<col width="11%" />
+<col width="13%" />
+<col width="10%" />
+<col width="12%" />
+<col width="13%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th align="left">Industry</th>
+<th align="left">Baseline</th>
+<th align="left">Primary Loss</th>
+<th align="left">Secondary Loss</th>
+<th align="left">Total Loss</th>
+<th align="left">Net Remaining</th>
+<th align="left">Loss Share (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">Financial Activities</td>
+<td align="left">388,422</td>
+<td align="left">187,016</td>
+<td align="left">0</td>
+<td align="left">187,016</td>
+<td align="left">201,406</td>
+<td align="left">48.15%</td>
+</tr>
+<tr class="even">
+<td align="left">Information</td>
+<td align="left">85,261</td>
+<td align="left">9,580</td>
+<td align="left">0</td>
+<td align="left">9,580</td>
+<td align="left">75,681</td>
+<td align="left">11.24%</td>
+</tr>
+<tr class="odd">
+<td align="left">Professional and Business Services</td>
+<td align="left">902,884</td>
+<td align="left">123,764</td>
+<td align="left">0</td>
+<td align="left">123,764</td>
+<td align="left">779,120</td>
+<td align="left">13.71%</td>
+</tr>
+<tr class="even">
+<td align="left">Private Education and Health Services</td>
+<td align="left">1,066,776</td>
+<td align="left">28,141</td>
+<td align="left">0</td>
+<td align="left">28,141</td>
+<td align="left">1,038,635</td>
+<td align="left">2.64%</td>
+</tr>
+<tr class="odd">
+<td align="left">Government</td>
+<td align="left">850,741</td>
+<td align="left">261,826</td>
+<td align="left">0</td>
+<td align="left">261,826</td>
+<td align="left">588,915</td>
+<td align="left">30.78%</td>
+</tr>
+<tr class="even">
+<td align="left">Trade, Transportation, &amp; Utilities</td>
+<td align="left">1,234,709</td>
+<td align="left">301,946</td>
+<td align="left">24,873</td>
+<td align="left">326,819</td>
+<td align="left">907,890</td>
+<td align="left">26.47%</td>
+</tr>
+<tr class="odd">
+<td align="left">Leisure and Hospitality</td>
+<td align="left">581,233</td>
+<td align="left">61,331</td>
+<td align="left">64,059</td>
+<td align="left">125,390</td>
+<td align="left">455,843</td>
+<td align="left">21.57%</td>
+</tr>
+<tr class="even">
+<td align="left">Manufacturing</td>
+<td align="left">564,336</td>
+<td align="left">53,758</td>
+<td align="left">0</td>
+<td align="left">53,758</td>
+<td align="left">510,578</td>
+<td align="left">9.53%</td>
+</tr>
+<tr class="odd">
+<td align="left">Construction</td>
+<td align="left">254,338</td>
+<td align="left">745</td>
+<td align="left">6,060</td>
+<td align="left">6,806</td>
+<td align="left">247,532</td>
+<td align="left">2.68%</td>
+</tr>
+<tr class="even">
+<td align="left">Mining</td>
+<td align="left">6,266</td>
+<td align="left">18</td>
+<td align="left">0</td>
+<td align="left">18</td>
+<td align="left">6,248</td>
+<td align="left">0.29%</td>
+</tr>
+<tr class="odd">
+<td align="left">Other Services</td>
+<td align="left">242,632</td>
+<td align="left">21,335</td>
+<td align="left">8,494</td>
+<td align="left">29,829</td>
+<td align="left">212,803</td>
+<td align="left">12.29%</td>
+</tr>
+<tr class="even">
+<td align="left"><strong>TOTAL ILLINOIS WORKFORCE</strong></td>
+<td align="left">6,177,598</td>
+<td align="left">1,049,460</td>
+<td align="left">103,486</td>
+<td align="left">1,152,947</td>
+<td align="left">5,024,651</td>
+<td align="left">18.66%</td>
+</tr>
+</tbody>
+</table>
+<p>
+<center>
+<b>Table 3: December 2030 Illinois Industry Job Loss Estimates</b>
+</center>
+</p>
+<p>
+The OLS Baseline puts normal employment at 6,177.598 without AI implementation. With combined losses from our model, estimated December 2030 job losses in Illinois sit at 1,152,947 or 18.66% of the estimated norm, including both primary and spillover estimates. Our model predicts 48.15% job losses in Financial Activities; 30.78% losses in Government; 26.47% job losses in Trade, Transportation, &amp; Utilities; and 21.57% losses in Leisure and Hospitality. The main spillovers occur in Leisure and Hospitality at 64,059, Trade, Transportation, &amp; Utilities at 24,873; Other Services at 21,335; and Construction at 6,060. The safest industries are Manufacturing at 9.53%, Private Education and Health Services at 2.64% and Mining at 0.29% with negligible cross-industry spillovers calculated.
+</p>
+</div>
+<div id="expanding-the-research" class="section level1" number="9">
+<h1><span class="header-section-number">9</span> Expanding the Research</h1>
+<div class="figure" style="text-align: center"><span style="display:block;" id="fig:figure8"></span>
+<img src="https://raw.githubusercontent.com/DJChallas/group1/main/figure8.svg" alt="Visualization of 2030 Illinois with Remaining Jobs" width="100%" />
+<p class="caption">
+Figure 9.1: Visualization of 2030 Illinois with Remaining Jobs
+</p>
+</div>
+<p>Our pipeline establishes a methodology to map qualitative skills to a robust job loss equation through Deterministic Heuristic Mapping and regression analysis. Expanding the research would apply detailed skill descriptors to careers (such as those listed on BLS and O*Net) identified below major industry headers for any state or career with the availability of 10 years of current employment information. Our model is very adaptable to changes in data. Beyond Illinois, we could run the analysis on data for the entire US or an industry for which a large loss is expected, such as Financial Activities. Already there are many websites and formulations for this inquiry but a dashboard could be built to estimate and visualize other states by harvesting data directly from the Bureau of Labor Statistics with an API. The effects of lost jobs on salaries could be estimated as well, applied to GDP. To be sure, AI will have a recession-level impact on the future of work. Data analysis can simulate a quantitative outlook for this outcome but a cultural shift will be necessary for humanity to sustain itself through this technological transformation.</p>
+</div>
+<div id="references" class="section level1 unnumbered">
+<h1>References</h1>
+<p>Bureau of Labor Statistics (original data):
+<a href="https://www.bls.gov/emp/tables/top-skills-by-detailed-occupation.htm" class="uri">https://www.bls.gov/emp/tables/top-skills-by-detailed-occupation.htm</a></p>
+<p>Cohn, Scott (2026, Jul 9). These 10 states are best positioned to land AI data center deals despite rising public opposition. CNBC. <a href="https://www.cnbc.com/2026/07/09/best-states-for-ai-data-centers.html" class="uri">https://www.cnbc.com/2026/07/09/best-states-for-ai-data-centers.html</a></p>
+<p>Del Rio-Chanona, R. M., Ernst, E., Merola, R., Samaan, D., &amp; Teutloff, O. (2025). AI and jobs: A review of theory, estimates, and evidence (arXiv:2509.15265) [Preprint]. arXiv. <a href="https://doi.org/10.48550/arXiv.2509.15265" class="uri">https://doi.org/10.48550/arXiv.2509.15265</a></p>
+<p>Eckhardt, S., &amp; Goldschlag, N. (2025, August 10). AI and jobs: The final word (until the next one). Economic Innovation Group. <a href="https://eig.org/ai-and-jobs-the-final-word" class="uri">https://eig.org/ai-and-jobs-the-final-word</a></p>
+<p>Frank, M. R., Ahn, Y. Y., &amp; Moro, E. (2025). AI exposure predicts unemployment risk: A new approach to technology-driven job loss. PNAS Nexus, 4(4). <a href="https://doi.org/10.1093/pnasnexus/pgaf107" class="uri">https://doi.org/10.1093/pnasnexus/pgaf107</a></p>
+<p>Gathmann, C., Grimm, F., &amp; Winkler, E. (2024). AI, task changes in jobs, and worker reallocation (IZA Discussion Paper No. 17554). IZA Institute of Labor Economics. <a href="https://www.iza.org/publications/dp/17554/ai-task-changes-in-jobs-and-worker-reallocation" class="uri">https://www.iza.org/publications/dp/17554/ai-task-changes-in-jobs-and-worker-reallocation</a></p>
+<p>Gmyrek, P., Berg, J., Kamiński, K., Konopczyński, F., Ładna, A., Nafradi, B., Rosłaniec, K., &amp; Troszyński, M. (2025). Generative AI and jobs: A refined global index of occupational exposure (ILO Working Paper No. 140). International Labour Office. <a href="https://doi.org/10.54394/HETP0387" class="uri">https://doi.org/10.54394/HETP0387</a></p>
+<p>Illinois Department of Labor Security (original data): <a href="https://ides.illinois.gov/resources/labor-market-information/ces.html" class="uri">https://ides.illinois.gov/resources/labor-market-information/ces.html</a></p>
+</div>
+<div id="appendices" class="section level1 unnumbered">
+<h1>Appendices</h1>
+<div id="appendix-a-illinois.csv" class="section level2 unnumbered">
+<h2>Appendix A: illinois.csv</h2>
+<p><a href="https://raw.githubusercontent.com/DJChallas/group1/main/illinois.csv" class="uri">https://raw.githubusercontent.com/DJChallas/group1/main/illinois.csv</a></p>
+</div>
+<div id="appendix-b-skills.csv" class="section level2 unnumbered">
+<h2>Appendix B: skills.csv</h2>
+<p><a href="https://raw.githubusercontent.com/DJChallas/group1/main/skills.csv" class="uri">https://raw.githubusercontent.com/DJChallas/group1/main/skills.csv</a></p>
+</div>
+<div id="appendix-c-python-for-visualizations" class="section level2 unnumbered">
+<h2>Appendix C: Python for Visualizations</h2>
+<p><a href="https://raw.githubusercontent.com/DJChallas/group1/main/Appendix_C.ipynb" class="uri">https://raw.githubusercontent.com/DJChallas/group1/main/Appendix_C.ipynb</a></p>
+</div>
+<div id="appendix-d-illinois_industry_spillover_multipliers.csv" class="section level2 unnumbered">
+<h2>Appendix D: illinois_industry_spillover_multipliers.csv</h2>
+<p><a href="https://raw.githubusercontent.com/DJChallas/group1/main/illinois_industry_spillover_multipliers.csv" class="uri">https://raw.githubusercontent.com/DJChallas/group1/main/illinois_industry_spillover_multipliers.csv</a></p>
+</div>
+<div id="appendix-e-python-for-ai-job-loss-score" class="section level2 unnumbered">
+<h2>Appendix E: Python for AI Job Loss Score</h2>
+<p><a href="https://raw.githubusercontent.com/DJChallas/group1/main/Appendix_E.ipynb" class="uri">https://raw.githubusercontent.com/DJChallas/group1/main/Appendix_E.ipynb</a></p>
+</div>
+<div id="appendix-f-final_illinois_ai_job_loss_estimates.csv" class="section level2 unnumbered">
+<h2>Appendix F: final_illinois_ai_job_loss_estimates.csv</h2>
+<p><a href="https://raw.githubusercontent.com/DJChallas/group1/main/final_illinois_ai_job_loss_estimates.csv" class="uri">https://raw.githubusercontent.com/DJChallas/group1/main/final_illinois_ai_job_loss_estimates.csv</a></p>
+</div>
+<div id="appendix-g-ols-regression-for-2030-non-ai-employment" class="section level2 unnumbered">
+<h2>Appendix G: OLS Regression for 2030 Non-AI Employment</h2>
+<p><a href="https://raw.githubusercontent.com/DJChallas/group1/main/Appendix_G.ipynb" class="uri">https://raw.githubusercontent.com/DJChallas/group1/main/Appendix_G.ipynb</a></p>
+</div>
+<div id="appendix-h-logit-regression-for-loss-score-s-curves" class="section level2 unnumbered">
+<h2>Appendix H: Logit Regression for Loss Score S-Curves</h2>
+<p><a href="https://raw.githubusercontent.com/DJChallas/group1/main/Appendix_H.ipynb" class="uri">https://raw.githubusercontent.com/DJChallas/group1/main/Appendix_H.ipynb</a></p>
+</div>
+<div id="appendix-i-python-for-master-integration-equation" class="section level2 unnumbered">
+<h2>Appendix I: Python for Master Integration Equation</h2>
+<p><a href="https://raw.githubusercontent.com/DJChallas/group1/main/Appendix_I.ipynb" class="uri">https://raw.githubusercontent.com/DJChallas/group1/main/Appendix_I.ipynb</a></p>
+</div>
+<div id="appendix-j-standard-errors-and-regression-tables" class="section level2 unnumbered">
+<h2>Appendix J: Standard Errors and Regression Tables</h2>
+<p><a href="https://raw.githubusercontent.com/DJChallas/group1/main/Appendix_J.ipynb" class="uri">https://raw.githubusercontent.com/DJChallas/group1/main/Appendix_J.ipynb</a></p>
+</div>
+</div>
+
+
+
+
+</div>
+
+<script>
+
+// add bootstrap table styles to pandoc tables
+function bootstrapStylePandocTables() {
+  $('tr.odd').parent('tbody').parent('table').addClass('table table-condensed');
+}
+$(document).ready(function () {
+  bootstrapStylePandocTables();
+});
+
+
+</script>
+
+<!-- tabsets -->
+
+<script>
+$(document).ready(function () {
+  window.buildTabsets("TOC");
+});
+
+$(document).ready(function () {
+  $('.tabset-dropdown > .nav-tabs > li').click(function () {
+    $(this).parent().toggleClass('nav-tabs-open');
+  });
+});
+</script>
+
+<!-- code folding -->
+
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+
+</body>
+</html>
